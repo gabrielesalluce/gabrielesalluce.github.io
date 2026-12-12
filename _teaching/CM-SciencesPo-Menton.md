@@ -9,4 +9,4 @@ location: "Menton, France"
 ---
 
 ### Cours magistral in Trade and International Finance - Fall 2026
-I tought the course magistral and the practical sessions for the course Trade and International Finance. History of Globalisation. Gravity, Ricardian and HOS models. Trade with imperfect competition. Trade Policies.
+I taught the cours magistral and the practical sessions for the course Trade and International Finance. History of Globalisation. Gravity, Ricardian and HOS models. Trade with imperfect competition. Trade Policies.

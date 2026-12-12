@@ -7,4 +7,5 @@ excerpt: 'This section is dedicated to my current work in progress'
 ---
 
 
-*"Political connections and wealth accumulation of US Ultra-rich"*, with Philipp Harting, and Giorgio Fagiolo
+- *"Shared Fortunes, Shared Politics: Corporate Co-Ownership and Billionaire Campaign Giving"*, with Philipp Harting and Giorgio Fagiolo
+- *"Political Capture in Local Governments: Evidence from Municipal Income Taxation in Italy"*, with Andrea Cancellieri
